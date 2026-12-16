@@ -1,2 +1,2 @@
-# Tic-Tac-To
+# Tic-Tac-Toe
 We are making a tic-tac-toe robot thing
